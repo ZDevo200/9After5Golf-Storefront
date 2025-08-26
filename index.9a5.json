@@ -1,0 +1,16 @@
+{
+  "sections": {
+    "main": {
+      "type": "home-hero",
+      "settings": {}
+    },
+    "trust": {
+      "type": "pdp-trust-row",
+      "settings": {}
+    }
+  },
+  "order": [
+    "main",
+    "trust"
+  ]
+}
